@@ -1,0 +1,175 @@
+.about {
+  position: relative;
+  background: #000;
+}
+
+.about-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 130px 0;
+}
+
+/* Spinning-text badge that overlaps the hero */
+.about-badge {
+  position: absolute;
+  top: -136px;
+  left: calc(50% - 133px);
+  z-index: 2;
+  line-height: 0;
+}
+
+.about-text {
+  width: 50%;
+  padding: 0 15px;
+}
+
+.about .section-title {
+  margin-bottom: 30px;
+}
+
+.about-intro {
+  color: var(--text-dim);
+}
+
+.about-facts {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  width: 80%;
+  padding-top: 40px;
+  font-family: var(--font-heading);
+  text-transform: uppercase;
+}
+
+.about-facts dt {
+  margin-bottom: 8px;
+  color: var(--lime);
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: -0.025em;
+  line-height: 1.1;
+}
+
+.about-facts dd {
+  color: var(--white);
+  line-height: 1.2;
+}
+
+.about-stats {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 45%;
+  padding: 0 15px;
+}
+
+.about-stats-row {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+.stat {
+  width: 195px;
+  padding: 60px 30px;
+  border: 1px solid var(--border);
+  border-radius: 95px;
+  background: #101112;
+  text-align: center;
+}
+
+.stat-value {
+  margin-bottom: 30px;
+  color: transparent;
+  font: 700 50px/1 var(--font-heading);
+  white-space: nowrap;
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.26);
+}
+
+.stat-label {
+  color: var(--white);
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  line-height: 1.4;
+}
+
+.about-star {
+  position: absolute;
+  top: calc(50% - 40px);
+  left: calc(50% - 60px);
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: var(--lime);
+  color: var(--panel-light);
+  font-size: 50px;
+}
+
+@media (max-width: 1024px) {
+  .about-inner {
+    flex-direction: column;
+    gap: 55px;
+    padding: 150px 0 100px;
+  }
+
+  .about-text,
+  .about-stats {
+    width: 80%;
+  }
+}
+
+@media (max-width: 767px) {
+  .about-badge {
+    top: -70px;
+    left: calc(50% - 65px);
+  }
+
+  .about-badge img {
+    width: 130px;
+  }
+
+  .about-text,
+  .about-stats,
+  .about-facts {
+    width: 100%;
+  }
+
+  .about-facts {
+    flex-wrap: wrap;
+    gap: 30px;
+  }
+
+  .about-stats-row {
+    gap: 20px;
+  }
+
+  .stat {
+    width: 140px;
+    padding: 50px 20px;
+  }
+
+  .stat-value {
+    margin-bottom: 20px;
+    font-size: 42px;
+  }
+
+  .stat-label {
+    font-size: 15px;
+  }
+
+  .about-star {
+    top: calc(50% - 35px);
+    left: calc(50% - 50px);
+    width: 100px;
+    height: 100px;
+    font-size: 30px;
+  }
+}

@@ -1,0 +1,155 @@
+.contact {
+  background: var(--panel);
+}
+
+.contact-inner {
+  display: flex;
+  align-items: flex-start;
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 130px 0;
+}
+
+.contact-form,
+.achievements {
+  width: 50%;
+  padding: 0 15px;
+}
+
+.contact .section-title {
+  margin-bottom: 50px;
+}
+
+/* Form fields, also used in the footer */
+.form label {
+  display: block;
+  margin-bottom: 10px;
+  color: var(--white);
+  font: 500 18px/1.85 var(--font-heading);
+}
+
+.form input,
+.form textarea {
+  display: block;
+  width: 100%;
+  height: 60px;
+  margin-bottom: 10px;
+  padding: 5px 14px;
+  border: 1px solid #69727d;
+  border-radius: 50px;
+  background: var(--white);
+  color: #1f2124;
+  font: 400 15px/1.4 var(--font-heading);
+}
+
+.form textarea {
+  height: 125px;
+  resize: vertical;
+}
+
+.form ::placeholder {
+  color: inherit;
+  opacity: 0.6;
+}
+
+.form-button {
+  width: 100%;
+  height: 40px;
+  border-radius: 50px;
+  background: var(--lime);
+  color: var(--black);
+  font-weight: 600;
+  line-height: 1.25;
+  transition: 0.3s;
+}
+
+.form-button:hover {
+  background: var(--white);
+}
+
+.form-button:disabled {
+  opacity: 0.5;
+  cursor: progress;
+}
+
+.form-message {
+  margin: 10px 0;
+  line-height: 1.2;
+}
+
+.form-message-success {
+  color: #5cb85c;
+}
+
+.form-message-error {
+  color: #d9534f;
+}
+
+.achievements {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  row-gap: 20px;
+}
+
+.achievement {
+  width: 50%;
+  padding: 45px 30px;
+  border: 1px solid var(--border);
+  color: var(--white);
+  font: 500 16px/1 var(--font-heading);
+}
+
+.achievement strong {
+  display: block;
+  margin-bottom: 26px;
+  color: transparent;
+  font-size: 46px;
+  font-weight: 700;
+  transition: 0.3s;
+  -webkit-text-stroke: 1px var(--white);
+}
+
+.achievement:hover strong {
+  color: var(--white);
+}
+
+.achievement span {
+  display: block;
+  text-transform: uppercase;
+}
+
+.achievement span::before {
+  margin: 0 8px;
+  content: "/";
+}
+
+@media (min-width: 1025px) and (max-width: 1200px), (max-width: 479px) {
+  .achievement {
+    padding: 40px 25px;
+    font-size: 14px;
+  }
+
+  .achievement strong {
+    margin-bottom: 27px;
+    font-size: 42px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .contact-inner {
+    padding: 100px 0;
+  }
+}
+
+@media (max-width: 767px) {
+  .contact-inner {
+    flex-direction: column;
+  }
+
+  .contact-form,
+  .achievements,
+  .achievement {
+    width: 100%;
+  }
+}
