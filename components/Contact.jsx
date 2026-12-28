@@ -23,7 +23,7 @@ export default function Contact() {
               required
             />
             <label htmlFor="contact-number">Number</label>
-            <input id="contact-number" name="number" type="number" placeholder="Number" required />
+            <input id="contact-number" name="number" type="tel" placeholder="Number" autoComplete="tel" required />
             <label htmlFor="contact-message">Message</label>
             <textarea id="contact-message" name="message" rows="4" />
           </FormspreeForm>

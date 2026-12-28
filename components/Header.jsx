@@ -96,6 +96,7 @@ export default function Header() {
           <button type="button" className="side-panel-close" aria-label="Close side panel" onClick={close}>
             <Icon name="close" />
           </button>
+          <Image className="side-panel-logo" src={logo} alt="" sizes="220px" quality={85} />
           <p className="side-panel-name">MUHAMMAD TAYYAB</p>
           <p className="side-panel-text">
             Transforming ideas into exceptional digital experiences through cutting-edge technologies and

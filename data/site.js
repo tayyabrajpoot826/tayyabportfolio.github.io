@@ -53,7 +53,7 @@ export const tools = [
 export const work = [
   [
     { period: "2023 — Present", title: "Shopify & WordPress Developer Technology Brainz, Lahore" },
-    { period: "2025 - 2026", title: "Shopify & WordPress Developer S&D mARKETING, Lahore" },
+    { period: "2025 - 2026", title: "Shopify & WordPress Developer S&D Marketing, Lahore" },
   ],
   [
     { period: "2023", title: "Web Development Intern Technology Brainz, Lahore" },
