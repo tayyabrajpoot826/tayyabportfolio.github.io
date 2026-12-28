@@ -62,13 +62,17 @@ export default function Footer() {
         </div>
       </div>
       <div className="footer-bottom">
-        <p data-reveal="fade-left">Copyright @2026, Muhammad Tayyab All Rights Reserved</p>
+        <p data-reveal="fade-left">Copyright © 2026 Muhammad Tayyab. All Rights Reserved</p>
         <ul data-reveal="fade-right">
-          {socialLinks.map((link) => (
-            <li key={link.label}>
-              <a href={link.href}>{link.label}</a>
-            </li>
-          ))}
+          {socialLinks
+            .filter((link) => link.href)
+            .map((link) => (
+              <li key={link.label}>
+                <a href={link.href} target="_blank" rel="noopener noreferrer">
+                  {link.label}
+                </a>
+              </li>
+            ))}
         </ul>
       </div>
     </footer>

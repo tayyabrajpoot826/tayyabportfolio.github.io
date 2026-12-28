@@ -3,7 +3,7 @@ export const site = {
   url: "https://tayyabportfolio.vercel.app",
   title: "Muhammad Tayyab – Shopify & WordPress Developer",
   description:
-    "I design and build clean, responsive, and high performing websites that deliver great user experiences and real business results.",
+    "I design and build clean, responsive, and high-performing websites that deliver great user experiences and real business results.",
   email: "tayyabrajpoot35@gmail.com",
   formEndpoint: "https://formspree.io/f/xnnvvyqb",
 };
@@ -16,15 +16,18 @@ export const navLinks = [
   { label: "Projects", href: "#projects" },
 ];
 
+// Paste a profile URL into an empty href to show that link in the footer.
 export const socialLinks = [
-  { label: "Facebook", href: "#" },
-  { label: "Instagram", href: "#" },
-  { label: "Linkedin", href: "#" },
+  { label: "GitHub", href: "https://github.com/tayyabrajpoot826" },
+  { label: "Portfolio", href: site.url },
+  { label: "LinkedIn", href: "" },
+  { label: "Facebook", href: "" },
+  { label: "Instagram", href: "" },
 ];
 
 export const facts = [
   { label: "born In", value: "Lahore", delay: 300 },
-  { label: "experience", value: "3+ Years", delay: 450 },
+  { label: "experience", value: "Nearly 3 Years", delay: 450 },
   { label: "date of birth", value: "08 APRIL 2004", delay: 550 },
 ];
 
@@ -37,6 +40,7 @@ export const services = [
   "Web Animations",
   "Mobile Friendly",
   "WordPress Builds",
+  "AI Chatbots",
 ];
 
 export const tools = [
@@ -52,12 +56,12 @@ export const tools = [
 
 export const work = [
   [
-    { period: "2023 — Present", title: "Shopify & WordPress Developer Technology Brainz, Lahore" },
-    { period: "2025 - 2026", title: "Shopify & WordPress Developer S&D Marketing, Lahore" },
+    { period: "April 2024 — Present", title: "Shopify & WordPress Developer Technology Brainz, Lahore" },
+    { period: "April 2025 — March 2026", title: "Shopify & WordPress Developer S&D Marketing (Hybrid)" },
   ],
   [
-    { period: "2023", title: "Web Development Intern Technology Brainz, Lahore" },
-    { period: "2026 — Present", title: "Shopify & WordPress Developer Gapsoe digital, karachi (Remote)" },
+    { period: "February 2024 — April 2024", title: "Web Development Intern Technology Brainz, Lahore" },
+    { period: "March 2026 — October 2026", title: "Shopify & WordPress Developer Gapsoe Digital Services (Remote)" },
   ],
 ];
 
@@ -92,10 +96,10 @@ export const reasons = [
   },
   {
     title: "Real Project Experience",
-    text: "Delivered 200+ live websites across various industries including fashion, tech, and services. Each project highlights professionalism, scalability, and attention to client requirements.",
+    text: "Shopify, WordPress, Webflow, and Squarespace websites for local and international clients, handled from requirements review through development, testing, optimization, and handover.",
     points: [
       "Multiple industries covered",
-      "20+ live client projects",
+      "Live client projects linked below",
       "Proven results and satisfied clients",
     ],
   },
@@ -106,6 +110,15 @@ export const reasons = [
       "User-focused UI/UX design",
       "Post-launch support & updates",
       "Smooth, intuitive user experience",
+    ],
+  },
+  {
+    title: "AI Chatbots & Storefront Automation",
+    text: "AI chatbots and storefront automation for Shopify, alongside webhook-driven syncs that keep orders, products, and inventory consistent with third-party systems.",
+    points: [
+      "AI chatbots & storefront automation",
+      "Order, product & inventory webhooks",
+      "Storefront API & Admin API integrations",
     ],
   },
 ];
@@ -123,10 +136,10 @@ export const skills = [
 ];
 
 export const achievements = [
-  { value: "200X", label: "Live Websites Delivered" },
-  { value: "100+", label: "HAPPY CLIENTS WORLDWIDE" },
-  { value: "100+", label: "SHOPIFY PROJECTS" },
-  { value: "80+", label: "WORDPRESS SOLUTIONS" },
-  { value: "3+ YEARS", label: "INDUSTRY EXPERIENCE" },
-  { value: "24/7", label: "CLIENT SUPPORT" },
+  { value: "SHOPIFY", label: "Liquid & Online Store 2.0" },
+  { value: "HEADLESS", label: "Storefront & Admin APIs" },
+  { value: "CMS", label: "WordPress, Webflow & Squarespace" },
+  { value: "REACT", label: "Components in Shopify Themes" },
+  { value: "NEARLY 3 YEARS", label: "INDUSTRY EXPERIENCE" },
+  { value: "AI CHATBOTS", label: "& Storefront Automation" },
 ];

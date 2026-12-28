@@ -5,8 +5,8 @@ import { Icon } from "./Icons";
 import SectionTitle from "./SectionTitle";
 
 const stats = {
-  projects: { value: "300+", label: "Live Projects" },
-  years: { value: "3+", label: "Years Experience" },
+  projects: { value: "Live", label: "Shopify & WordPress Projects" },
+  years: { value: "~3", label: "Years Experience" },
   tools: { value: "10+", label: "Tools Mastered" },
 };
 
@@ -32,7 +32,7 @@ export default function About() {
             PEOPLE THROUGH THE INTERNET
           </SectionTitle>
           <p className="about-intro" data-reveal="fade-up">
-            A Passionate Shopify &amp; WordPress developer, adept at building dynamic, high-performing websites
+            A passionate Shopify &amp; WordPress developer, adept at building dynamic, high-performing websites
             with a focus on functionality, aesthetics, and seamless user experience. My expertise lies in custom
             theme development, advanced coding solutions, and optimizing eCommerce platforms for scalability and
             efficiency. With a keen eye for detail and a commitment to industry best practices, I deliver tailored

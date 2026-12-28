@@ -33,7 +33,7 @@ function Timeline({ columns, ...props }) {
 export default function Experience() {
   return (
     <section className="experience" id="study-work">
-      <SectionTitle label="MY Experience resume">work &amp; Education</SectionTitle>
+      <SectionTitle label="My Experience">work &amp; Education</SectionTitle>
       <div className="experience-columns">
         <div className="experience-work">
           <div className="experience-heading" data-reveal="fade-up">

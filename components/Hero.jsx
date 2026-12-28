@@ -12,11 +12,11 @@ export default function Hero() {
             Available for Work
           </p>
           <h1 className="hero-title">
-            Hi , I&apos;m <span className="hero-name">Muhammad Tayyab</span>
+            Hi, I&apos;m <span className="hero-name">Muhammad Tayyab</span>
           </h1>
           <p className="hero-role">Shopify &amp; WordPress Developer</p>
           <p className="hero-intro">
-            I design and build clean, responsive, and high performing websites that deliver great user
+            I design and build clean, responsive, and high-performing websites that deliver great user
             experiences and real business results.
           </p>
           <div className="hero-buttons">

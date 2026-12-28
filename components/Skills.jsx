@@ -13,16 +13,16 @@ export default function Skills() {
     <section className="skills" id="skills">
       <div className="skills-inner">
         <div className="skills-text">
-          <SectionTitle label="professional skills of me" data-reveal="fade-left">
-            professional skill
+          <SectionTitle label="My professional skills" data-reveal="fade-left">
+            professional skills
           </SectionTitle>
           <p>
-            I am a highly skilled and passionate Shopify &amp; WordPress Developer with strong expertise
-            in building modern, responsive, and conversion-focused websites. I specialize in custom theme
-            development, advanced customization, performance optimization, and creating seamless user
-            experiences for eCommerce and business websites. With hands-on experience in Shopify,
-            WooCommerce, Elementor, Liquid, HTML, CSS, JavaScript, PHP, and Laravel, I develop scalable
-            and visually engaging solutions tailored to client needs.
+            I am a Shopify &amp; WordPress Developer with nearly 3 years of professional experience
+            building responsive, conversion-focused eCommerce and business websites. I work across
+            traditional and Headless Shopify, using Liquid, Online Store 2.0, Metafields,
+            Metaobjects, the Storefront and Admin APIs, and webhooks, along with AI chatbots and
+            storefront automation. I also build with WooCommerce, Elementor, Webflow, Squarespace,
+            PHP, JavaScript (ES6+), and React.
           </p>
           <p>
             My expertise includes custom Shopify sections, dynamic product functionality, WooCommerce
