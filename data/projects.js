@@ -75,7 +75,7 @@ export const shopifyProjects = [
   {
     title: "Bikky - Cookie Maker",
     description:
-      "A digital marketing agency website offering SEO, PPC, social media management, and streaming TV advertising.",
+      "A cozy Shopify store for Bikky, featuring a single-serve cookie maker that bakes one warm cookie in minutes, with playful branding, simple product storytelling, and a smooth shopping experience.",
     url: "https://getbikky.com/",
     image: "/images/projects/bikky-cookie-maker.webp",
     tags: ["Shopify"],
@@ -91,7 +91,7 @@ export const shopifyProjects = [
   {
     title: "Real Garage Life",
     description:
-      "A cozy Shopify store for Bikky, featuring a single-serve cookie maker that bakes one warm cookie in minutes, with playful branding, simple product storytelling, and a smooth shopping experience.",
+      "A Shopify store for Real Garage Life, featuring four-post car lifts, storage, and garage accessories with shopping by vehicle and lifestyle, product search, and bold branding.",
     url: "https://realgaragelife.com/",
     image: "/images/projects/real-garage-life.webp",
     tags: ["Shopify"],
@@ -134,7 +134,7 @@ export const wordpressProjects = [
   {
     title: "TROUTVILLE FIRE DEPARTMENT",
     description:
-      "A community-facing fire department website with emergency information, department news, and local resources",
+      "A community-facing fire department website with emergency information, department news, and local resources.",
     url: "https://troutvillefire.wpenginepowered.com/",
     image: "/images/projects/troutville-fire-department.webp",
     tags: ["WordPress"],
@@ -166,7 +166,7 @@ export const wordpressProjects = [
   {
     title: "KSA NEW",
     description:
-      "A short description of this project and what was built.",
+      "A bold redesign for KSA Integration, a service-disabled veteran-owned company, presenting its warrior care, warrior readiness, and contracts pages.",
     url: "https://ksanew.wpenginepowered.com/",
     image: "/images/projects/ksa-new.jpg",
     tags: ["WordPress", "Elementor"],

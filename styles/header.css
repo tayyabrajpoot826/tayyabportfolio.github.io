@@ -246,7 +246,7 @@
   z-index: 2;
   width: 420px;
   height: 100dvh;
-  padding: 155px 50px 50px;
+  padding: 80px 50px 50px;
   overflow-y: auto;
   scrollbar-width: none;
   background: #131313;
@@ -278,6 +278,12 @@
   background: var(--black);
   color: var(--lime);
   font-size: 18px;
+}
+
+.side-panel-logo {
+  display: block;
+  width: 220px;
+  margin-bottom: 40px;
 }
 
 .side-panel-name {

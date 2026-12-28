@@ -16,7 +16,7 @@ export default function Hero() {
           </h1>
           <p className="hero-role">Shopify &amp; WordPress Developer</p>
           <p className="hero-intro">
-            I design and build clean,responsive, and high performing websites that deliver great user
+            I design and build clean, responsive, and high performing websites that deliver great user
             experiences and real business results.
           </p>
           <div className="hero-buttons">

@@ -45,7 +45,7 @@ export default function Footer() {
             </ul>
           </div>
           <div className="footer-form" data-reveal="fade-up">
-            <h2>Any Querries?</h2>
+            <h2>Any Queries?</h2>
             <p>Send me your email, and I’ll get back to you very soon.</p>
             <FormspreeForm buttonLabel="SEND NOW" aria-label="Email form">
               <label htmlFor="footer-email">Email</label>
