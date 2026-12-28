@@ -1,0 +1,39 @@
+.marquee {
+  padding: 30px 0;
+  overflow: hidden;
+  background: var(--panel);
+  color: var(--white);
+  font: 700 20px/1.2 var(--font-heading);
+  letter-spacing: -0.025em;
+  text-transform: uppercase;
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee 35s linear infinite;
+}
+
+.marquee-right .marquee-track {
+  animation-direction: reverse;
+}
+
+.marquee ul,
+.marquee li {
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+}
+
+.marquee .icon {
+  margin: 0 29.5px 0 30px;
+  color: var(--lime);
+  font-size: 18px;
+}
+
+/* The track holds four copies of the list, so moving by one copy loops seamlessly. */
+@keyframes marquee {
+  to {
+    transform: translateX(-25%);
+  }
+}

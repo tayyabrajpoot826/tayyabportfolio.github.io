@@ -1,0 +1,286 @@
+.projects {
+  padding: 130px 0;
+}
+
+.projects-inner {
+  max-width: 1320px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.projects-label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 16px;
+  padding-top: 9.3px;
+  color: var(--lime);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.projects-label::before,
+.projects-label::after {
+  width: 28px;
+  height: 1px;
+  background: var(--lime);
+  content: "";
+}
+
+.projects-heading {
+  margin-bottom: 52px;
+  font-size: clamp(32px, 5vw, 56px);
+  font-weight: 900;
+  letter-spacing: -2px;
+  line-height: 1;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 55px;
+  text-align: left;
+}
+
+.project-card {
+  position: relative;
+  overflow: hidden;
+  background: #0e0e0e;
+}
+
+.project-card-extra {
+  animation: project-in 0.5s ease both;
+}
+
+@keyframes project-in {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+}
+
+.project-number {
+  position: absolute;
+  top: 16px;
+  left: 20px;
+  z-index: 1;
+  color: rgba(255, 255, 255, 0.08);
+  font-size: 72px;
+  font-weight: 700;
+  line-height: 1;
+  pointer-events: none;
+  transition: opacity 0.3s;
+}
+
+.project-image {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+}
+
+.project-image img {
+  object-fit: cover;
+  filter: brightness(0.9);
+  transition:
+    transform 0.6s ease,
+    filter 0.4s ease;
+}
+
+.project-overlay {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.project-visit {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 13px 32px;
+  background: var(--lime);
+  color: #000;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  transition: opacity 0.2s;
+}
+
+.project-visit:hover {
+  color: #000;
+  opacity: 0.88;
+}
+
+.project-visit svg {
+  width: 11px;
+}
+
+.project-info {
+  position: relative;
+  padding: 22px 24px 26px;
+  border-top: 1px solid #1e1e1e;
+}
+
+.project-info::after {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: var(--lime);
+  content: "";
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.5s ease;
+}
+
+.project-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.project-title {
+  font: 700 17px/1.85 var(--font-body);
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.project-link {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border: 1px solid #2a2a2a;
+  border-radius: 50%;
+  transition: 0.3s;
+}
+
+.project-link svg {
+  width: 15px;
+}
+
+.project-description {
+  margin: 10px 0 12px;
+  color: #555;
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  color: var(--lime);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.project-tags li {
+  padding: 3px 0;
+}
+
+.project-tags li + li::before {
+  margin: 0 6px;
+  color: #333;
+  content: "·";
+}
+
+.project-card:hover .project-number {
+  opacity: 0;
+}
+
+.project-card:hover .project-image img {
+  filter: brightness(0.35);
+  transform: scale(1.07);
+}
+
+.project-card:hover .project-overlay,
+.project-overlay:focus-within {
+  opacity: 1;
+}
+
+.project-card:hover .project-info::after {
+  transform: none;
+}
+
+.project-card:hover .project-link {
+  border-color: var(--lime);
+  background: var(--lime);
+}
+
+/* "View all projects" button: the underline grows into a full background on hover. */
+.projects-toggle {
+  position: relative;
+  height: 60px;
+  margin-top: 50px;
+  padding: 0 52px;
+  border-radius: 10px;
+  color: var(--white);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.projects-toggle::before {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--lime);
+  content: "";
+  transition: height 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.projects-toggle span {
+  position: relative;
+  transition: color 0.3s;
+}
+
+.projects-toggle:hover::before {
+  height: 100%;
+}
+
+.projects-toggle:hover span {
+  color: #000;
+}
+
+@media (max-width: 1366px) {
+  .projects {
+    padding: 130px 15px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .projects {
+    padding: 130px 30px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .projects {
+    padding: 100px 45px;
+  }
+}
+
+@media (max-width: 767px) {
+  .projects {
+    padding: 100px 15px;
+  }
+
+  .projects-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

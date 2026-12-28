@@ -1,0 +1,259 @@
+:root {
+  --lime: #c9f31d;
+  --white: #fff;
+  --text: #b1b1b1;
+  --text-dim: #757575;
+  --black: #070707;
+  --background: #0f0e0e;
+  --panel: #171717;
+  --panel-light: #1f1f1f;
+  --border: #353535;
+  --font-body: var(--font-inter), sans-serif;
+  --font-heading: var(--font-dm-sans), sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  position: relative;
+  overflow-x: hidden;
+  background: var(--background);
+  color: var(--text);
+  font: 400 16px/1.85 var(--font-body);
+  overflow-wrap: break-word;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  color: var(--white);
+  font-family: var(--font-heading);
+  font-weight: 500;
+  letter-spacing: -0.025em;
+  line-height: 1.2;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+a:hover {
+  color: var(--lime);
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  vertical-align: middle;
+}
+
+button {
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 2px solid var(--lime);
+  outline-offset: 3px;
+}
+
+.icon {
+  display: block;
+  flex: none;
+  height: 1em;
+}
+
+.highlight {
+  color: var(--lime);
+}
+
+/* Section title: star, small lime label and a large heading */
+.section-title {
+  line-height: 1;
+}
+
+.section-label {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+  color: var(--lime);
+  font-weight: 500;
+  line-height: 21.6px;
+  text-transform: uppercase;
+}
+
+.section-label .icon {
+  margin-right: 10px;
+  font-size: 18px;
+}
+
+.section-heading {
+  font-size: 45px;
+  text-transform: uppercase;
+}
+
+@media (max-width: 1200px) {
+  .section-heading {
+    font-size: 38px;
+  }
+}
+
+@media (max-width: 767px) {
+  .section-heading {
+    font-size: 32px;
+  }
+}
+
+@media (max-width: 479px) {
+  .section-heading {
+    font-size: 28px;
+  }
+}
+
+/* Faint vertical lines behind the page */
+.grid-lines {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  pointer-events: none;
+}
+
+.grid-lines span {
+  width: 1px;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.grid-lines span:first-child {
+  grid-column-start: 2;
+}
+
+@media (max-width: 1024px) {
+  .grid-lines {
+    grid-template-columns: repeat(6, 1fr);
+  }
+
+  .grid-lines span:nth-child(n + 6) {
+    display: none;
+  }
+}
+
+@media (max-width: 479px) {
+  .grid-lines {
+    grid-template-columns: repeat(5, 1fr);
+  }
+
+  .grid-lines span:nth-child(n + 5) {
+    display: none;
+  }
+}
+
+/* Entrance animations, started by components/RevealOnScroll.jsx */
+[data-reveal] {
+  opacity: 0;
+}
+
+[data-revealed] {
+  opacity: 1;
+  animation: 1.25s ease both;
+}
+
+[data-revealed][data-reveal="fade-up"] {
+  animation-name: fade-up;
+}
+
+[data-revealed][data-reveal="fade-down"] {
+  animation-name: fade-down;
+}
+
+[data-revealed][data-reveal="fade-left"] {
+  animation-name: fade-left;
+}
+
+[data-revealed][data-reveal="fade-right"] {
+  animation-name: fade-right;
+}
+
+[data-revealed][data-reveal="zoom-in"] {
+  animation-name: zoom-in;
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(100%);
+  }
+}
+
+@keyframes fade-down {
+  from {
+    opacity: 0;
+    transform: translateY(-100%);
+  }
+}
+
+@keyframes fade-left {
+  from {
+    opacity: 0;
+    transform: translateX(-100%);
+  }
+}
+
+@keyframes fade-right {
+  from {
+    opacity: 0;
+    transform: translateX(100%);
+  }
+}
+
+@keyframes zoom-in {
+  from {
+    opacity: 0;
+    transform: scale(0.3);
+  }
+
+  50% {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .preloader {
+    display: none;
+  }
+}

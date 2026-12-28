@@ -1,0 +1,114 @@
+.why-hire-me {
+  padding: 50px max(15px, calc(50% - 645px));
+  background: #131313;
+}
+
+.why-hire-me .section-title {
+  margin-bottom: 60px;
+  text-align: center;
+}
+
+.why-hire-me .section-label {
+  justify-content: center;
+}
+
+.reason {
+  display: grid;
+  grid-template-columns: 327fr 546fr 327fr;
+  align-items: center;
+  margin-bottom: 50px;
+  padding: 0 45px 50px;
+  border-bottom: 1px solid #212324;
+}
+
+.reason-title {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+.reason-title h3 {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.reason-text {
+  margin: 0 30px;
+  padding-left: 20px;
+  border-left: 1px solid var(--lime);
+  color: var(--text-dim);
+}
+
+.reason-points {
+  color: var(--white);
+  font: 500 18px/1.85 var(--font-heading);
+}
+
+.reason-points li {
+  display: flex;
+  align-items: center;
+}
+
+.reason-points li + li {
+  margin-top: 10px;
+}
+
+.reason-points .icon {
+  width: 20px;
+  margin-right: 13px;
+  color: var(--lime);
+  font-size: 16px;
+}
+
+@media (max-width: 1200px) {
+  .reason {
+    padding: 0 30px 50px;
+  }
+
+  .reason-title {
+    gap: 40px;
+  }
+
+  .reason-title h3 {
+    font-size: 18px;
+  }
+
+  .reason-text {
+    margin: 0 20px;
+    font-size: 15px;
+  }
+
+  .reason-points {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .why-hire-me {
+    padding-block: 100px;
+  }
+
+  .reason {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 35px;
+    padding: 0 45px 50px;
+  }
+
+  .reason-text {
+    margin: 0;
+  }
+}
+
+@media (max-width: 767px) {
+  .reason {
+    padding: 0 20px 50px;
+  }
+
+  .reason-title {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
