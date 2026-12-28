@@ -7,7 +7,7 @@ import SectionTitle from "./SectionTitle";
 const stats = {
   projects: { value: "Live", label: "Shopify & WordPress Projects" },
   years: { value: "~3", label: "Years Experience" },
-  tools: { value: "10+", label: "Tools Mastered" },
+  tools: { value: "10+", label: "Tools & Platforms" },
 };
 
 function Stat({ value, label, ...props }) {

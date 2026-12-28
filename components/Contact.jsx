@@ -7,8 +7,8 @@ export default function Contact() {
     <section className="contact" id="contact">
       <div className="contact-inner">
         <div className="contact-form" data-reveal="fade-up">
-          <SectionTitle label="Applied for Work">
-            MY WORK GOT <span className="highlight">RESULTS</span> FOR EVERY CLIENT
+          <SectionTitle label="Get in Touch">
+            LET&apos;S <span className="highlight">WORK</span> TOGETHER
           </SectionTitle>
           <FormspreeForm buttonLabel="SUBMIT" aria-label="Contact form">
             <label htmlFor="contact-name">Name</label>

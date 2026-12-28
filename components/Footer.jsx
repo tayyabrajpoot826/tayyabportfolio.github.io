@@ -37,9 +37,9 @@ export default function Footer() {
                 </a>
               </li>
               <li>
-                <a href="tel:03085197308">
+                <a href="tel:+923085197308">
                   <Icon name="phone" />
-                  <strong>03085197308</strong>
+                  <strong>+92 308 5197308</strong>
                 </a>
               </li>
             </ul>

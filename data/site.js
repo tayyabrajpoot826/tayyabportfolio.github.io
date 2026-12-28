@@ -26,7 +26,7 @@ export const socialLinks = [
 ];
 
 export const facts = [
-  { label: "born In", value: "Lahore", delay: 300 },
+  { label: "Based in", value: "Lahore", delay: 300 },
   { label: "experience", value: "Nearly 3 Years", delay: 450 },
   { label: "date of birth", value: "08 APRIL 2004", delay: 550 },
 ];
@@ -48,7 +48,7 @@ export const tools = [
   "Elementor",
   "JavaScript",
   "PHP",
-  "GSAP",
+  "React.js",
   "Divi",
   "WPBakery",
   "ACF",
@@ -66,8 +66,8 @@ export const work = [
 ];
 
 export const study = [
-  [{ period: "2018 — 2023", title: "Matriculation & Intermediate (cadet college pasrur)" }],
-  [{ period: "2024 — Ongoing", title: "Bachelors in Computer science [BSCS] (Virtual University)" }],
+  [{ period: "2018 — 2023", title: "Intermediate (ICS) & Matriculation (Cadet College Pasrur)" }],
+  [{ period: "In Progress", title: "BS Computer Science (Virtual University of Pakistan)" }],
 ];
 
 export const reasons = [
@@ -82,32 +82,32 @@ export const reasons = [
   },
   {
     title: "E-commerce Expertise",
-    text: "Expert in Shopify store setups, custom theme development, plugin integration, and payment gateway configuration to maximize sales and user experience.",
+    text: "Shopify and WooCommerce builds covering custom theme development, reusable sections, app integrations, product structures, and checkout flows.",
     points: [
       "Shopify store setup & theme customization",
-      "Payment & app integration",
+      "App & third-party API integration",
       "Optimized for sales and conversions",
     ],
   },
   {
     title: "WordPress & CMS Mastery",
-    text: "Proficient with WordPress themes, Elementor, Gutenberg, and essential plugins to create dynamic and user-friendly websites for businesses and portfolios.",
-    points: ["Custom themes and layouts", "Elementor & Gutenberg expert", "Plugin setup & optimization"],
+    text: "Proficient with custom WordPress themes, ACF, Elementor, Divi, Avada, and plugin customization to create dynamic and user-friendly websites for businesses and portfolios.",
+    points: ["Custom themes and layouts", "Elementor, Divi, Avada & WPBakery", "Plugin setup & optimization"],
   },
   {
     title: "Real Project Experience",
     text: "Shopify, WordPress, Webflow, and Squarespace websites for local and international clients, handled from requirements review through development, testing, optimization, and handover.",
     points: [
-      "Multiple industries covered",
+      "Local and international clients",
       "Live client projects linked below",
-      "Proven results and satisfied clients",
+      "End-to-end project ownership",
     ],
   },
   {
     title: "UI/UX & Ongoing Support",
-    text: "Design intuitive, engaging interfaces for optimal user experience. Provide continuous maintenance and support post-launch to ensure websites remain secure, fast, and up-to-date.",
+    text: "Build responsive, intuitive interfaces from design requirements, then provide ongoing maintenance, content updates, and feature enhancements after launch.",
     points: [
-      "User-focused UI/UX design",
+      "Responsive UI/UX implementation",
       "Post-launch support & updates",
       "Smooth, intuitive user experience",
     ],

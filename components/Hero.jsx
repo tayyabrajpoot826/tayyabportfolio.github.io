@@ -24,7 +24,7 @@ export default function Hero() {
               View Projects
               <ArrowBadge />
             </a>
-            <a className="button button-outline" href="tel:03085197308">
+            <a className="button button-outline" href="tel:+923085197308">
               Contact Me
               <Icon name="send" />
             </a>
