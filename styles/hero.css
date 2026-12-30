@@ -127,6 +127,13 @@
   }
 }
 
+/* Keeps the buttons clear of the About badge, which overlaps the hero. */
+@media (min-width: 768px) and (max-width: 1200px) {
+  .hero-inner {
+    padding-bottom: 150px;
+  }
+}
+
 @media (max-width: 767px) {
   .hero-inner {
     flex-direction: column;
