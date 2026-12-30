@@ -3,7 +3,7 @@ export const site = {
   url: "https://tayyabportfolio.vercel.app",
   title: "Muhammad Tayyab – Shopify & WordPress Developer",
   description:
-    "Shopify and WordPress Developer in Lahore, Pakistan, building responsive, conversion-focused eCommerce and business websites, Headless Shopify storefronts, and AI chatbots.",
+    "Shopify and WordPress Developer in Lahore, Pakistan, building responsive, conversion-focused eCommerce and business websites, Headless Shopify storefronts, AI chatbots, and custom-coded websites with admin dashboards.",
   email: "tayyabrajpoot35@gmail.com",
   formEndpoint: "https://formspree.io/f/xnnvvyqb",
 };
@@ -38,6 +38,8 @@ export const services = [
   "AI Chatbots",
   "WordPress Builds",
   "WooCommerce",
+  "Custom Websites",
+  "Admin Dashboards",
   "Webflow Sites",
   "API Integrations",
   "Speed Optimization",
@@ -119,6 +121,11 @@ export const reasons = [
     points: ["Webflow CMS & dynamic content", "Interactions & third-party embeds", "Client handover & training"],
   },
   {
+    title: "Custom Websites & Admin Dashboards",
+    text: "When a ready-made platform doesn't fit, I code the website from scratch and build an admin dashboard around the way your business works, so your team can manage it from one place.",
+    points: ["Fully custom-coded websites", "Admin dashboards built for your team", "Features planned around your workflow"],
+  },
+  {
     title: "End-to-End Ownership",
     text: "I take projects from requirements review through development, testing, optimization, and handover, then support them with maintenance and updates.",
     points: ["Core Web Vitals & page speed", "Cross-browser testing & QA", "Ongoing maintenance & feature updates"],
@@ -143,6 +150,7 @@ export const skillGroups = [
   { name: "AI Chatbots", items: "Chatbot integration and storefront chat for Shopify stores" },
   { name: "WordPress", items: "WooCommerce, ACF, Custom Post Types, PHP templates, hooks & filters" },
   { name: "Webflow & Squarespace", items: "Webflow CMS, interactions, custom code, Squarespace customization" },
+  { name: "Custom Websites", items: "Custom-coded websites, custom admin dashboards, responsive layouts" },
   { name: "Front-End", items: "JavaScript (ES6+), React.js, HTML5, CSS3, Bootstrap, jQuery" },
   { name: "SEO & Performance", items: "On-Page SEO, Core Web Vitals, page speed, cross-browser testing" },
   { name: "Workflow", items: "Git, GitHub, VS Code, Vercel, Chrome DevTools, cPanel" },
@@ -154,6 +162,7 @@ export const inquiryTypes = [
   "AI chatbot for a Shopify store",
   "WordPress or WooCommerce site",
   "Webflow or Squarespace site",
+  "Custom website or admin dashboard",
   "Job opportunity",
   "Something else",
 ];

@@ -42,6 +42,10 @@ export default function About() {
               My recent work includes AI chatbots for Shopify stores. On WordPress, I use ACF, WooCommerce, and custom
               PHP templates so clients can manage their own content. I also deliver sites in Webflow and Squarespace.
             </p>
+            <p>
+              When a project needs more than a platform offers, I build custom-coded websites with their own admin
+              dashboards, so they stay just as easy to manage.
+            </p>
           </div>
           <dl className="about-facts">
             {facts.map((fact) => (

@@ -16,13 +16,13 @@ export default function Hero() {
           </h1>
           <p className="hero-role">Shopify &amp; WordPress Developer</p>
           <ul className="hero-skills">
-            {["Headless Shopify", "Webflow", "React", "AI Chatbots"].map((skill) => (
+            {["Headless Shopify", "Custom Websites", "Webflow", "React", "AI Chatbots"].map((skill) => (
               <li key={skill}>{skill}</li>
             ))}
           </ul>
           <p className="hero-intro">
-            I build conversion-focused online stores and business websites, from custom Shopify themes and
-            Headless storefronts to WordPress sites you can update yourself.
+            I build conversion-focused online stores and business websites, from Shopify themes and
+            WordPress sites to fully custom-coded websites with their own admin dashboards.
           </p>
           <div className="hero-buttons">
             <a className="button button-primary" href="#projects">

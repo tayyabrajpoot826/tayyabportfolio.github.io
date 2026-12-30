@@ -17,8 +17,8 @@ export default function Skills() {
             professional skills
           </SectionTitle>
           <p>
-            I work across traditional and Headless Shopify, WordPress, Webflow, and Squarespace, with growing
-            full-stack capability in PHP, JavaScript, and React.
+            I work across traditional and Headless Shopify, WordPress, Webflow, Squarespace, and custom-coded
+            websites, with growing full-stack capability in PHP, JavaScript, and React.
           </p>
           <dl className="skills-groups">
             {skillGroups.map((group) => (
