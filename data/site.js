@@ -3,7 +3,7 @@ export const site = {
   url: "https://tayyabportfolio.vercel.app",
   title: "Muhammad Tayyab – Shopify & WordPress Developer",
   description:
-    "I design and build clean, responsive, and high performing websites that deliver great user experiences and real business results.",
+    "Shopify and WordPress Developer in Lahore, Pakistan, building responsive, conversion-focused eCommerce and business websites, Headless Shopify storefronts, and AI chatbots.",
   email: "tayyabrajpoot35@gmail.com",
   formEndpoint: "https://formspree.io/f/xnnvvyqb",
 };
@@ -16,97 +16,111 @@ export const navLinks = [
   { label: "Projects", href: "#projects" },
 ];
 
+// Paste a profile URL into an empty href to show that link in the footer.
 export const socialLinks = [
-  { label: "Facebook", href: "#" },
-  { label: "Instagram", href: "#" },
-  { label: "Linkedin", href: "#" },
+  { label: "GitHub", href: "https://github.com/tayyabrajpoot826" },
+  { label: "Portfolio", href: site.url },
+  { label: "LinkedIn", href: "" },
+  { label: "Facebook", href: "" },
+  { label: "Instagram", href: "" },
 ];
 
 export const facts = [
-  { label: "born In", value: "Lahore", delay: 300 },
-  { label: "experience", value: "3+ Years", delay: 450 },
-  { label: "date of birth", value: "08 APRIL 2004", delay: 550 },
+  { label: "Based in", value: "Lahore", delay: 300 },
+  { label: "Experience", value: "Nearly 3 Years", delay: 450 },
+  { label: "Languages", value: "English, Urdu", delay: 550 },
 ];
 
 export const services = [
-  "Web Development",
-  "Landing Pages",
-  "Business Websites",
-  "E-Commerce",
-  "Custom Themes",
-  "Web Animations",
-  "Mobile Friendly",
+  "Shopify Themes",
+  "Headless Shopify",
+  "AI Chatbots",
   "WordPress Builds",
+  "WooCommerce",
+  "Webflow Sites",
+  "API Integrations",
+  "Speed Optimization",
 ];
 
 export const tools = [
-  "WordPress",
-  "Elementor",
+  "Liquid",
+  "GraphQL",
   "JavaScript",
+  "React.js",
   "PHP",
-  "GSAP",
-  "Divi",
-  "WPBakery",
   "ACF",
+  "Elementor",
+  "Divi",
+  "Avada",
+  "WPBakery",
 ];
 
 export const work = [
   [
-    { period: "2023 — Present", title: "Shopify & WordPress Developer Technology Brainz, Lahore" },
-    { period: "2025 - 2026", title: "Shopify & WordPress Developer S&D Marketing, Lahore" },
+    {
+      period: "April 2024 — Present",
+      title: "Shopify & WordPress Developer",
+      place: "Technology Brainz",
+      text: "Own custom Shopify and WordPress builds for international clients end to end, including reusable Liquid sections, Headless Shopify features, webhooks, and AI chatbots.",
+    },
+    {
+      period: "March 2026 — October 2026",
+      title: "Shopify & WordPress Developer",
+      place: "Gapsoe Digital Services (Remote)",
+      text: "Built Shopify, WordPress, Webflow, and Squarespace sites for international clients, with Storefront and Admin API integrations and React components in Shopify themes.",
+    },
   ],
   [
-    { period: "2023", title: "Web Development Intern Technology Brainz, Lahore" },
-    { period: "2026 — Present", title: "Shopify & WordPress Developer Gapsoe digital, karachi (Remote)" },
+    {
+      period: "April 2025 — March 2026",
+      title: "Shopify & WordPress Developer",
+      place: "S&D Marketing (Hybrid)",
+      text: "Turned design requirements into production-ready Shopify and WordPress sites, configured WooCommerce stores, and handled On-Page SEO and speed optimization.",
+    },
+    {
+      period: "February 2024 — April 2024",
+      title: "Web Development Intern",
+      place: "Technology Brainz",
+      text: "Moved from HTML5, CSS3, and JavaScript fundamentals into Shopify theme customization and WordPress development with Elementor and Git.",
+    },
   ],
 ];
 
 export const study = [
-  [{ period: "2018 — 2023", title: "Matriculation & Intermediate (cadet college pasrur)" }],
-  [{ period: "2024 — Ongoing", title: "Bachelors in Computer science [BSCS] (Virtual University)" }],
+  [{ period: "In Progress", title: "BS Computer Science", place: "Virtual University of Pakistan" }],
+  [{ period: "2018 — 2023", title: "Intermediate (ICS) & Matriculation", place: "Cadet College Pasrur" }],
 ];
 
 export const reasons = [
   {
-    title: "Custom Website Development",
-    text: "I build highly responsive and scalable Shopify and WordPress websites. Each site is tailored to your brand with clean code, SEO optimization, and fast-loading performance.",
-    points: [
-      "Fully responsive across devices",
-      "Clean and maintainable code",
-      "Optimized for speed and performance",
-    ],
+    title: "Shopify Theme Development",
+    text: "I build custom Online Store 2.0 themes in Liquid, with reusable sections, Metafields, and Metaobjects that reduce repeat custom work on later builds.",
+    points: ["Custom sections, blocks & JSON templates", "AJAX cart & cart drawer", "Store migration & app integrations"],
   },
   {
-    title: "E-commerce Expertise",
-    text: "Expert in Shopify store setups, custom theme development, plugin integration, and payment gateway configuration to maximize sales and user experience.",
-    points: [
-      "Shopify store setup & theme customization",
-      "Payment & app integration",
-      "Optimized for sales and conversions",
-    ],
+    title: "Headless Shopify & APIs",
+    text: "I connect storefronts to external services through the Storefront and Admin APIs, with token-based authentication and secure API key handling.",
+    points: ["GraphQL & REST APIs", "Order, product & inventory webhooks", "Validation, error & retry handling"],
   },
   {
-    title: "WordPress & CMS Mastery",
-    text: "Proficient with WordPress themes, Elementor, Gutenberg, and essential plugins to create dynamic and user-friendly websites for businesses and portfolios.",
-    points: ["Custom themes and layouts", "Elementor & Gutenberg expert", "Plugin setup & optimization"],
+    title: "AI Chatbots & Storefront Automation",
+    text: "I integrate AI chatbots into Shopify stores, giving shoppers conversational assistance within the existing storefront design.",
+    points: ["AI chatbots for Shopify stores", "Storefront chat experience", "Automated data syncs"],
   },
   {
-    title: "Real Project Experience",
-    text: "Delivered 200+ live websites across various industries including fashion, tech, and services. Each project highlights professionalism, scalability, and attention to client requirements.",
-    points: [
-      "Multiple industries covered",
-      "20+ live client projects",
-      "Proven results and satisfied clients",
-    ],
+    title: "WordPress & WooCommerce",
+    text: "I build WordPress sites with custom PHP templates, ACF, and Custom Post Types, structured so clients can update content without developer support.",
+    points: ["Elementor, Divi, Avada & WPBakery", "WooCommerce products & checkout flows", "Plugin integration & customization"],
   },
   {
-    title: "UI/UX & Ongoing Support",
-    text: "Design intuitive, engaging interfaces for optimal user experience. Provide continuous maintenance and support post-launch to ensure websites remain secure, fast, and up-to-date.",
-    points: [
-      "User-focused UI/UX design",
-      "Post-launch support & updates",
-      "Smooth, intuitive user experience",
-    ],
+    title: "Webflow & Squarespace",
+    text: "I deliver responsive Webflow sites using CMS collections, interactions, and custom code embeds, and build and customize Squarespace sites.",
+    points: ["Webflow CMS & dynamic content", "Interactions & third-party embeds", "Client handover & training"],
+  },
+  {
+    title: "End-to-End Ownership",
+    text: "I take projects from requirements review through development, testing, optimization, and handover, then support them with maintenance and updates.",
+    points: ["Core Web Vitals & page speed", "Cross-browser testing & QA", "Ongoing maintenance & feature updates"],
   },
 ];
 
@@ -119,14 +133,25 @@ export const skills = [
   { name: "WordPress", icon: "wordpress" },
   { name: "ACF", icon: "acf" },
   { name: "Squarespace", icon: "squarespace" },
-  { name: "Github", icon: "github" },
+  { name: "GitHub", icon: "github" },
+];
+
+export const skillGroups = [
+  { name: "Shopify", items: "Liquid, Online Store 2.0, Metafields, Metaobjects, theme schema, Shopify CLI" },
+  { name: "Headless & APIs", items: "Storefront API, Admin API, GraphQL, REST, webhooks, authentication, Postman" },
+  { name: "AI Chatbots", items: "Chatbot integration and storefront chat for Shopify stores" },
+  { name: "WordPress", items: "WooCommerce, ACF, Custom Post Types, PHP templates, hooks & filters" },
+  { name: "Webflow & Squarespace", items: "Webflow CMS, interactions, custom code, Squarespace customization" },
+  { name: "Front-End", items: "JavaScript (ES6+), React.js, HTML5, CSS3, Bootstrap, jQuery" },
+  { name: "SEO & Performance", items: "On-Page SEO, Core Web Vitals, page speed, cross-browser testing" },
+  { name: "Workflow", items: "Git, GitHub, VS Code, Vercel, Chrome DevTools, cPanel" },
 ];
 
 export const achievements = [
-  { value: "200X", label: "Live Websites Delivered" },
-  { value: "100+", label: "HAPPY CLIENTS WORLDWIDE" },
-  { value: "100+", label: "SHOPIFY PROJECTS" },
-  { value: "80+", label: "WORDPRESS SOLUTIONS" },
-  { value: "3+ YEARS", label: "INDUSTRY EXPERIENCE" },
-  { value: "24/7", label: "CLIENT SUPPORT" },
+  { value: "SHOPIFY", label: "Liquid & Online Store 2.0" },
+  { value: "HEADLESS", label: "Storefront & Admin APIs" },
+  { value: "CMS", label: "WordPress, Webflow & Squarespace" },
+  { value: "REACT", label: "Components in Shopify Themes" },
+  { value: "NEARLY 3 YEARS", label: "INDUSTRY EXPERIENCE" },
+  { value: "AI CHATBOTS", label: "& Storefront Automation" },
 ];

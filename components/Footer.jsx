@@ -18,7 +18,7 @@ export default function Footer() {
             />
           </div>
           <nav className="footer-links" aria-label="Footer" data-reveal="fade-up">
-            <h2>Quick Link</h2>
+            <h2>Quick Links</h2>
             <ul>
               {navLinks.map((link) => (
                 <li key={link.href}>
@@ -37,9 +37,9 @@ export default function Footer() {
                 </a>
               </li>
               <li>
-                <a href="tel:03085197308">
+                <a href="tel:+923085197308">
                   <Icon name="phone" />
-                  <strong>03085197308</strong>
+                  <strong>+92 308 5197308</strong>
                 </a>
               </li>
             </ul>
@@ -62,13 +62,17 @@ export default function Footer() {
         </div>
       </div>
       <div className="footer-bottom">
-        <p data-reveal="fade-left">Copyright @2026, Muhammad Tayyab All Rights Reserved</p>
+        <p data-reveal="fade-left">Copyright © 2026 Muhammad Tayyab. All Rights Reserved</p>
         <ul data-reveal="fade-right">
-          {socialLinks.map((link) => (
-            <li key={link.label}>
-              <a href={link.href}>{link.label}</a>
-            </li>
-          ))}
+          {socialLinks
+            .filter((link) => link.href)
+            .map((link) => (
+              <li key={link.label}>
+                <a href={link.href} target="_blank" rel="noopener noreferrer">
+                  {link.label}
+                </a>
+              </li>
+            ))}
         </ul>
       </div>
     </footer>

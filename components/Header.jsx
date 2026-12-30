@@ -77,7 +77,7 @@ export default function Header() {
           <button type="button" className="mobile-menu-close" aria-label="Close menu" onClick={close}>
             <Icon name="close" />
           </button>
-          <p className="mobile-menu-title">Tayyab</p>
+          <p className="mobile-menu-title">Muhammad Tayyab</p>
           <ul className="mobile-menu-links">
             {navLinks.map((link) => (
               <li key={link.href}>
@@ -99,8 +99,7 @@ export default function Header() {
           <Image className="side-panel-logo" src={logo} alt="" sizes="220px" quality={85} />
           <p className="side-panel-name">MUHAMMAD TAYYAB</p>
           <p className="side-panel-text">
-            Transforming ideas into exceptional digital experiences through cutting-edge technologies and
-            innovative solutions
+            Shopify and WordPress Developer in Lahore, Pakistan, working with local and international clients.
           </p>
           <ul className="side-panel-links">
             {navLinks.map((link) => (
@@ -121,7 +120,7 @@ export default function Header() {
             <li>
               <a href="tel:+923085197308">
                 <Icon name="phone" />
-                +923085197308
+                +92 308 5197308
               </a>
             </li>
           </ul>

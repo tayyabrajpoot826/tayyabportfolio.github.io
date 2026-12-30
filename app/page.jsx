@@ -31,7 +31,7 @@ export default function Home() {
         <Projects id="projects" title="EXPLORE MY SHOPIFY PROJECTS" projects={shopifyProjects} />
         <Projects
           id="wordpress-projects"
-          title="EXPLORE MY WORDPRESS PROJECTS"
+          title="EXPLORE MY WORDPRESS & SQUARESPACE PROJECTS"
           projects={wordpressProjects}
         />
         <Contact />

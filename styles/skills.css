@@ -15,8 +15,18 @@
   margin-bottom: 40px;
 }
 
-.skills-text p + p {
-  margin-top: 20px;
+.skills-groups {
+  margin-top: 30px;
+}
+
+.skills-groups div {
+  padding: 14px 0;
+  border-top: 1px solid var(--border);
+}
+
+.skills-groups dt {
+  color: var(--white);
+  font-weight: 500;
 }
 
 .skills-list {

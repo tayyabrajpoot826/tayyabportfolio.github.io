@@ -7,7 +7,7 @@ import SectionTitle from "./SectionTitle";
 export default function WhyHireMe() {
   return (
     <section className="why-hire-me" id="why-hire-me">
-      <SectionTitle label="Why hire Me" data-reveal="fade-up">
+      <SectionTitle label="Why Hire Me" data-reveal="fade-up">
         WHAT SETS ME APART
       </SectionTitle>
       {reasons.map((reason) => (

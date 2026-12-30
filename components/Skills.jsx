@@ -1,4 +1,4 @@
-import { skills } from "@/data/site";
+import { skillGroups, skills } from "@/data/site";
 import { AcfIcon, Icon, ShopifyIcon } from "./Icons";
 import SectionTitle from "./SectionTitle";
 
@@ -13,28 +13,21 @@ export default function Skills() {
     <section className="skills" id="skills">
       <div className="skills-inner">
         <div className="skills-text">
-          <SectionTitle label="professional skills of me" data-reveal="fade-left">
-            professional skill
+          <SectionTitle label="What I work with" data-reveal="fade-left">
+            professional skills
           </SectionTitle>
           <p>
-            I am a highly skilled and passionate Shopify &amp; WordPress Developer with strong expertise
-            in building modern, responsive, and conversion-focused websites. I specialize in custom theme
-            development, advanced customization, performance optimization, and creating seamless user
-            experiences for eCommerce and business websites. With hands-on experience in Shopify,
-            WooCommerce, Elementor, Liquid, HTML, CSS, JavaScript, PHP, and Laravel, I develop scalable
-            and visually engaging solutions tailored to client needs.
+            I work across traditional and Headless Shopify, WordPress, Webflow, and Squarespace, with growing
+            full-stack capability in PHP, JavaScript, and React.
           </p>
-          <p>
-            My expertise includes custom Shopify sections, dynamic product functionality, WooCommerce
-            customization, speed optimization, responsive UI/UX implementation, API integrations, and
-            fully dynamic WordPress development using ACF and custom post types. I focus on writing
-            clean, maintainable code while ensuring high performance, mobile responsiveness, SEO-friendly
-            structure, and smooth functionality across all devices.
-          </p>
-          <p>
-            I am dedicated to delivering professional, high-quality digital experiences that help
-            businesses grow, improve conversions, and establish a strong online presence.
-          </p>
+          <dl className="skills-groups">
+            {skillGroups.map((group) => (
+              <div key={group.name}>
+                <dt>{group.name}</dt>
+                <dd>{group.items}</dd>
+              </div>
+            ))}
+          </dl>
         </div>
         <ul className="skills-list">
           {skills.map((skill) => (
