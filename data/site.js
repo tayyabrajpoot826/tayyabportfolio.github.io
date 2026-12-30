@@ -14,6 +14,7 @@ export const navLinks = [
   { label: "Study & Work", href: "#study-work" },
   { label: "Why Hire Me", href: "#why-hire-me" },
   { label: "Projects", href: "#projects" },
+  { label: "Contact", href: "#contact" },
 ];
 
 // Paste a profile URL into an empty href to show that link in the footer.
@@ -147,11 +148,12 @@ export const skillGroups = [
   { name: "Workflow", items: "Git, GitHub, VS Code, Vercel, Chrome DevTools, cPanel" },
 ];
 
-export const achievements = [
-  { value: "SHOPIFY", label: "Liquid & Online Store 2.0" },
-  { value: "HEADLESS", label: "Storefront & Admin APIs" },
-  { value: "CMS", label: "WordPress, Webflow & Squarespace" },
-  { value: "REACT", label: "Components in Shopify Themes" },
-  { value: "NEARLY 3 YEARS", label: "INDUSTRY EXPERIENCE" },
-  { value: "AI CHATBOTS", label: "& Storefront Automation" },
+export const inquiryTypes = [
+  "Shopify store or theme",
+  "Headless Shopify or API integration",
+  "AI chatbot for a Shopify store",
+  "WordPress or WooCommerce site",
+  "Webflow or Squarespace site",
+  "Job opportunity",
+  "Something else",
 ];
