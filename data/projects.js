@@ -9,7 +9,7 @@ export const shopifyProjects = [
     tags: ["Shopify"],
   },
   {
-    title: "husqvarna",
+    title: "Husqvarna",
     description:
       "An outdoor equipment website for Husqvarna, featuring lawn mowers, chainsaws, trimmers, and garden tools with clear product navigation and trusted branding.",
     url: "https://www.husqvarna.com/us/",
@@ -25,7 +25,7 @@ export const shopifyProjects = [
     tags: ["Shopify"],
   },
   {
-    title: "porchswing",
+    title: "The Porch Swing Company",
     description:
       "A porch furniture website for The Porch Swing Company, featuring porch swings, swing beds, gliders, rocking chairs, and outdoor accessories with deep category navigation and timeless outdoor styling.",
     url: "https://theporchswingcompany.com/",
@@ -33,7 +33,7 @@ export const shopifyProjects = [
     tags: ["Shopify"],
   },
   {
-    title: "Moda Furniture",
+    title: "Moda Home Furniture",
     description:
       "A stylish Shopify store for Moda Home Furniture, showcasing premium living, dining, and bedroom furniture. The website features clean branding, intuitive navigation, and a seamless online shopping experience.",
     url: "https://modahf.com/",
@@ -49,7 +49,7 @@ export const shopifyProjects = [
     tags: ["Shopify"],
   },
   {
-    title: "Runners",
+    title: "Runner’s Athletics",
     description:
       "A performance running gear website for Runner’s Athletics, featuring running sunglasses, apparel, shoes, hats, and accessories with sporty branding and clear product navigation.",
     url: "https://www.runnersathletics.com",
@@ -57,7 +57,7 @@ export const shopifyProjects = [
     tags: ["Shopify"],
   },
   {
-    title: "Dress Outlet",
+    title: "The Dress Outlet",
     description:
       "A formal dress website for The Dress Outlet, featuring prom dresses, evening gowns, wedding guest dresses, and plus-size styles with broad category navigation and affordable fashion options.",
     url: "https://www.thedressoutlet.com/",
@@ -65,15 +65,15 @@ export const shopifyProjects = [
     tags: ["Shopify"],
   },
   {
-    title: "Inspire Hair Co",
+    title: "Inspire Hair Co.",
     description:
-      "A stylish Shopify store for Inspire Hair Co., designed for haircare products with clean branding, intuitive navigation, and a seamless shopping experience.",
+      "A Shopify store for Inspire Hair Co., a luxury salon, hair extension brand, and education provider, with paths to book, shop extensions, and get certified.",
     url: "https://shop.inspirehairco.com/",
     image: "/images/projects/inspire-hair-co.webp",
     tags: ["Shopify"],
   },
   {
-    title: "Bikky - Cookie Maker",
+    title: "Bikky Cookie Maker",
     description:
       "A cozy Shopify store for Bikky, featuring a single-serve cookie maker that bakes one warm cookie in minutes, with playful branding, simple product storytelling, and a smooth shopping experience.",
     url: "https://getbikky.com/",
@@ -100,7 +100,7 @@ export const shopifyProjects = [
 
 export const wordpressProjects = [
   {
-    title: "HOMETOWN HEATING & AIR",
+    title: "Hometown Heating & Air",
     description:
       "Expert HVAC services website covering AC repair and heating installation with service areas and booking CTAs.",
     url: "https://hometownheatingandairva.com/",
@@ -108,7 +108,7 @@ export const wordpressProjects = [
     tags: ["WordPress", "Elementor"],
   },
   {
-    title: "TINYBULL",
+    title: "TinyBull",
     description:
       "A digital marketing agency website offering SEO, PPC, social media management, and streaming TV advertising.",
     url: "https://tinybull.com/",
@@ -116,15 +116,15 @@ export const wordpressProjects = [
     tags: ["WordPress", "ACF"],
   },
   {
-    title: "RESI RHINO",
+    title: "Resi Rhino",
     description:
-      "A bold residential services website with strong visual branding and conversion-driven page structure.",
+      "A marketing agency website for Resi Rhino, which helps HVAC, plumbing, roofing, and other home service companies generate leads, with bold branding and clear calls to action.",
     url: "https://resirhino.wpenginepowered.com/",
     image: "/images/projects/resi-rhino.jpg",
     tags: ["WordPress", "ACF"],
   },
   {
-    title: "SPIVEY SERVICES",
+    title: "Spivey Services",
     description:
       "A services company website covering traffic control rentals and sanitation solutions across Virginia.",
     url: "https://spivey-services.com/",
@@ -132,7 +132,7 @@ export const wordpressProjects = [
     tags: ["WordPress", "Elementor"],
   },
   {
-    title: "TROUTVILLE FIRE DEPARTMENT",
+    title: "Troutville Fire Department",
     description:
       "A community-facing fire department website with emergency information, department news, and local resources.",
     url: "https://troutvillefire.wpenginepowered.com/",
@@ -140,17 +140,17 @@ export const wordpressProjects = [
     tags: ["WordPress"],
   },
   {
-    title: "CYPRESS",
+    title: "Cypress",
     description:
-      "A polished business website with streamlined navigation and a modern layout built for conversions.",
+      "A website for Cypress Environmental Consulting, presenting its environmental compliance services with streamlined navigation and clear calls to action.",
     url: "https://cypress3.wpenginepowered.com/",
     image: "/images/projects/cypress.jpg",
     tags: ["WordPress"],
   },
   {
-    title: "McGILL (THE MRG)",
+    title: "McGill (The MRG)",
     description:
-      "A sleek corporate website for McGill built on Squarespace with clean branding and professional presentation.",
+      "A Squarespace website for McGill Resolution Group, presenting its dispute resolution, HR advisory, and employment strategy services with consultation booking.",
     url: "https://www.the-mrg.com/",
     image: "/images/projects/mcgill-the-mrg.jpg",
     tags: ["Squarespace"],
@@ -164,7 +164,7 @@ export const wordpressProjects = [
     tags: ["WordPress", "Elementor"],
   },
   {
-    title: "KSA NEW",
+    title: "KSA Integration (New Design)",
     description:
       "A bold redesign for KSA Integration, a service-disabled veteran-owned company, presenting its warrior care, warrior readiness, and contracts pages.",
     url: "https://ksanew.wpenginepowered.com/",
@@ -172,7 +172,7 @@ export const wordpressProjects = [
     tags: ["WordPress", "Elementor"],
   },
   {
-    title: "SWELL PLUMBING CO",
+    title: "Swell Plumbing Co.",
     description:
       "A conversion-focused local business site for a residential plumber covering repiping, water heaters, and emergency repairs.",
     url: "https://swellplumbingco.com/",
@@ -180,7 +180,7 @@ export const wordpressProjects = [
     tags: ["WordPress", "Elementor"],
   },
   {
-    title: "KSA INTEGRATION",
+    title: "KSA Integration",
     description:
       "A corporate website for a consulting and analytics firm with structured service, solutions, and portfolio sections.",
     url: "https://www.ksaintegration.com/",
@@ -188,7 +188,7 @@ export const wordpressProjects = [
     tags: ["WordPress", "ACF"],
   },
   {
-    title: "PEOPLE INCORPORATED",
+    title: "People Incorporated",
     description:
       "A nonprofit mental health services website with program listings, wellness portal access, and community resources.",
     url: "https://peopleincorporated.org/",
@@ -196,15 +196,15 @@ export const wordpressProjects = [
     tags: ["WordPress", "Elementor"],
   },
   {
-    title: "NEBRASKA HOME PEDIATRICS",
+    title: "Nebraska Home Pediatrics",
     description:
-      "A pediatric and urgent care clinic website with appointment booking, services, and patient trust-building content.",
+      "A primary and urgent care clinic website for pediatric and adult patients in Omaha, with appointment scheduling, a patient portal link, and service information.",
     url: "https://nebraskahomepediatrics.com/",
     image: "/images/projects/nebraska-home-pediatrics.jpg",
     tags: ["WordPress", "Elementor"],
   },
   {
-    title: "SOUTHERN PORCHES REALTY",
+    title: "Southern Porches Realty",
     description:
       "A full-service property management website with listings, agent info, and a warm Southern hospitality brand voice.",
     url: "https://southernporchesrealty.com/",

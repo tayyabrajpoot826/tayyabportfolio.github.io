@@ -27,16 +27,15 @@ export default function About() {
       </a>
       <div className="about-inner">
         <div className="about-text">
-          <SectionTitle label="Introduction of Myself" data-reveal="fade-left">
+          <SectionTitle label="About Me" data-reveal="fade-left">
             I&apos;M A <span className="highlight">SHOPIFY &amp; WORDPRESS DEVELOPER</span> CONNECTING BRANDS TO
             PEOPLE THROUGH THE INTERNET
           </SectionTitle>
           <p className="about-intro" data-reveal="fade-up">
-            A passionate Shopify &amp; WordPress developer, adept at building dynamic, high-performing websites
-            with a focus on functionality, aesthetics, and seamless user experience. My expertise lies in custom
-            theme development, advanced coding solutions, and optimizing eCommerce platforms for scalability and
-            efficiency. With a keen eye for detail and a commitment to industry best practices, I deliver tailored
-            solutions that enhance brand presence and drive business growth.
+            Shopify and WordPress Developer with nearly 3 years of professional experience delivering responsive,
+            conversion-focused eCommerce and business websites for local and international clients. I work across
+            traditional and Headless Shopify, build WordPress sites that clients can manage themselves, and deliver
+            client sites in Webflow and Squarespace. My recent work includes AI chatbots for Shopify stores.
           </p>
           <dl className="about-facts">
             {facts.map((fact) => (

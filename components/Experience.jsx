@@ -14,6 +14,8 @@ function Timeline({ columns, ...props }) {
                 {item.period}
               </p>
               <h4 className="timeline-title">{item.title}</h4>
+              <p className="timeline-place">{item.place}</p>
+              {item.text && <p className="timeline-text">{item.text}</p>}
               <span className="timeline-arrow">
                 <Icon name="arrowRight" />
               </span>

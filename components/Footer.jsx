@@ -18,7 +18,7 @@ export default function Footer() {
             />
           </div>
           <nav className="footer-links" aria-label="Footer" data-reveal="fade-up">
-            <h2>Quick Link</h2>
+            <h2>Quick Links</h2>
             <ul>
               {navLinks.map((link) => (
                 <li key={link.href}>

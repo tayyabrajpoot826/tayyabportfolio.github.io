@@ -1,4 +1,4 @@
-import { skills } from "@/data/site";
+import { skillGroups, skills } from "@/data/site";
 import { AcfIcon, Icon, ShopifyIcon } from "./Icons";
 import SectionTitle from "./SectionTitle";
 
@@ -13,28 +13,21 @@ export default function Skills() {
     <section className="skills" id="skills">
       <div className="skills-inner">
         <div className="skills-text">
-          <SectionTitle label="My professional skills" data-reveal="fade-left">
+          <SectionTitle label="What I work with" data-reveal="fade-left">
             professional skills
           </SectionTitle>
           <p>
-            I am a Shopify &amp; WordPress Developer with nearly 3 years of professional experience
-            building responsive, conversion-focused eCommerce and business websites. I work across
-            traditional and Headless Shopify, using Liquid, Online Store 2.0, Metafields,
-            Metaobjects, the Storefront and Admin APIs, and webhooks, along with AI chatbots and
-            storefront automation. I also build with WooCommerce, Elementor, Webflow, Squarespace,
-            PHP, JavaScript (ES6+), and React.
+            I work across traditional and Headless Shopify, WordPress, Webflow, and Squarespace, with growing
+            full-stack capability in PHP, JavaScript, and React.
           </p>
-          <p>
-            My expertise includes custom Shopify sections, dynamic product functionality, WooCommerce
-            customization, speed optimization, responsive UI/UX implementation, API integrations, and
-            fully dynamic WordPress development using ACF and custom post types. I focus on writing
-            clean, maintainable code while ensuring high performance, mobile responsiveness, SEO-friendly
-            structure, and smooth functionality across all devices.
-          </p>
-          <p>
-            I am dedicated to delivering professional, high-quality digital experiences that help
-            businesses grow, improve conversions, and establish a strong online presence.
-          </p>
+          <dl className="skills-groups">
+            {skillGroups.map((group) => (
+              <div key={group.name}>
+                <dt>{group.name}</dt>
+                <dd>{group.items}</dd>
+              </div>
+            ))}
+          </dl>
         </div>
         <ul className="skills-list">
           {skills.map((skill) => (
