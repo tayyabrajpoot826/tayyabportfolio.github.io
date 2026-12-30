@@ -10,14 +10,28 @@
   padding: 130px 0;
 }
 
-.contact-form,
-.achievements {
-  width: 50%;
+.contact-form {
+  width: 60%;
   padding: 0 15px;
 }
 
+.contact-details {
+  width: 40%;
+  padding: 0 15px 0 60px;
+}
+
 .contact .section-title {
-  margin-bottom: 50px;
+  margin-bottom: 20px;
+}
+
+.contact-intro {
+  margin-bottom: 35px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 20px;
 }
 
 /* Form fields, also used in the footer */
@@ -29,12 +43,13 @@
 }
 
 .form input,
+.form select,
 .form textarea {
   display: block;
   width: 100%;
   height: 60px;
   margin-bottom: 10px;
-  padding: 5px 14px;
+  padding: 5px 20px;
   border: 1px solid #69727d;
   border-radius: 50px;
   background: var(--white);
@@ -43,8 +58,22 @@
 }
 
 .form textarea {
-  height: 125px;
+  height: 150px;
+  padding: 16px 20px;
+  border-radius: 24px;
   resize: vertical;
+}
+
+.form select {
+  padding-right: 45px;
+  appearance: none;
+  background: var(--white)
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%231f2124' stroke-width='2'%3E%3Cpath d='m1 1 5 5 5-5'/%3E%3C/svg%3E")
+    no-repeat right 20px center;
+}
+
+.form input[type="hidden"] {
+  display: none;
 }
 
 .form ::placeholder {
@@ -54,7 +83,8 @@
 
 .form-button {
   width: 100%;
-  height: 40px;
+  height: 56px;
+  margin-top: 10px;
   border-radius: 50px;
   background: var(--lime);
   color: var(--black);
@@ -82,58 +112,64 @@
 }
 
 .form-message-error {
-  color: #d9534f;
+  color: #ff7b76;
 }
 
-.achievements {
+.form-message a {
+  text-decoration: underline;
+}
+
+.contact-details {
+  margin-top: 10px;
+}
+
+.contact-details h3 {
+  font-size: 24px;
+}
+
+.contact-details dl {
+  margin: 20px 0 50px;
+}
+
+.contact-details dl div {
   display: flex;
   flex-wrap: wrap;
-  align-items: flex-start;
-  row-gap: 20px;
+  gap: 4px 20px;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--border);
 }
 
-.achievement {
-  width: 50%;
-  padding: 45px 30px;
-  border: 1px solid var(--border);
+.contact-details dt {
+  width: 110px;
+}
+
+.contact-details dd {
   color: var(--white);
-  font: 500 16px/1 var(--font-heading);
+  font-weight: 500;
 }
 
-.achievement strong {
-  display: block;
-  margin-bottom: 26px;
-  color: transparent;
-  font-size: 46px;
-  font-weight: 700;
+.contact-details a {
   transition: 0.3s;
-  -webkit-text-stroke: 1px var(--white);
 }
 
-.achievement:hover strong {
-  color: var(--white);
+.contact-details a:hover {
+  color: var(--lime);
 }
 
-.achievement span {
-  display: block;
-  text-transform: uppercase;
+.contact-details ul {
+  margin-top: 20px;
 }
 
-.achievement span::before {
-  margin: 0 8px;
-  content: "/";
+.contact-details li {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  padding: 6px 0;
 }
 
-@media (min-width: 1025px) and (max-width: 1200px), (max-width: 479px) {
-  .achievement {
-    padding: 40px 25px;
-    font-size: 14px;
-  }
-
-  .achievement strong {
-    margin-bottom: 27px;
-    font-size: 42px;
-  }
+.contact-details li .icon {
+  color: var(--lime);
+  font-size: 12px;
 }
 
 @media (max-width: 1024px) {
@@ -145,11 +181,16 @@
 @media (max-width: 767px) {
   .contact-inner {
     flex-direction: column;
+    gap: 60px;
   }
 
   .contact-form,
-  .achievements,
-  .achievement {
+  .contact-details {
     width: 100%;
+    padding: 0 15px;
+  }
+
+  .form-row {
+    grid-template-columns: minmax(0, 1fr);
   }
 }

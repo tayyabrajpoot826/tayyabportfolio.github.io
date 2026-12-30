@@ -1,13 +1,14 @@
 import Image from "next/image";
+import { shopifyProjects, wordpressProjects } from "@/data/projects";
 import { facts } from "@/data/site";
 import badge from "@/public/images/about-me-badge.png";
 import { Icon } from "./Icons";
 import SectionTitle from "./SectionTitle";
 
 const stats = {
-  projects: { value: "Live", label: "Shopify & WordPress Projects" },
-  years: { value: "~3", label: "Years Experience" },
-  tools: { value: "10+", label: "Tools & Platforms" },
+  projects: { value: shopifyProjects.length + wordpressProjects.length, label: "Featured Projects" },
+  years: { value: "2024", label: "Working Since" },
+  tools: { value: "4", label: "Website Platforms" },
 };
 
 function Stat({ value, label, ...props }) {
@@ -28,15 +29,20 @@ export default function About() {
       <div className="about-inner">
         <div className="about-text">
           <SectionTitle label="About Me" data-reveal="fade-left">
-            I&apos;M A <span className="highlight">SHOPIFY &amp; WORDPRESS DEVELOPER</span> CONNECTING BRANDS TO
-            PEOPLE THROUGH THE INTERNET
+            <span className="highlight">SHOPIFY &amp; WORDPRESS</span> SITES BUILT TO CONVERT AND EASY TO MANAGE
           </SectionTitle>
-          <p className="about-intro" data-reveal="fade-up">
-            Shopify and WordPress Developer with nearly 3 years of professional experience delivering responsive,
-            conversion-focused eCommerce and business websites for local and international clients. I work across
-            traditional and Headless Shopify, build WordPress sites that clients can manage themselves, and deliver
-            client sites in Webflow and Squarespace. My recent work includes AI chatbots for Shopify stores.
-          </p>
+          <div className="about-intro" data-reveal="fade-up">
+            <p>
+              I&apos;m a developer in Lahore, Pakistan, with nearly 3 years of professional experience. I take
+              Shopify and WordPress projects for local and international clients from requirements through
+              development, testing, and handover.
+            </p>
+            <p>
+              On Shopify, I work with Liquid, Online Store 2.0, and Headless builds on the Storefront and Admin APIs.
+              My recent work includes AI chatbots for Shopify stores. On WordPress, I use ACF, WooCommerce, and custom
+              PHP templates so clients can manage their own content. I also deliver sites in Webflow and Squarespace.
+            </p>
+          </div>
           <dl className="about-facts">
             {facts.map((fact) => (
               <div key={fact.label} data-reveal="fade-up" style={{ animationDelay: `${fact.delay}ms` }}>

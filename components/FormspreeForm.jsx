@@ -29,16 +29,17 @@ export default function FormspreeForm({ buttonLabel, children, ...props }) {
     <form className="form" method="post" action={site.formEndpoint} onSubmit={onSubmit} {...props}>
       {children}
       <button type="submit" className="form-button" disabled={status === "sending"}>
-        {buttonLabel}
+        {status === "sending" ? "Sending…" : buttonLabel}
       </button>
       {status === "sent" && (
         <p className="form-message form-message-success" role="status">
-          Your submission was successful.
+          Thanks, your message was sent. I&apos;ll reply by email.
         </p>
       )}
       {status === "failed" && (
         <p className="form-message form-message-error" role="alert">
-          Your submission failed because of an error.
+          Your message wasn&apos;t sent. Please try again, or email me at{" "}
+          <a href={`mailto:${site.email}`}>{site.email}</a>.
         </p>
       )}
     </form>

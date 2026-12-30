@@ -59,9 +59,23 @@
   letter-spacing: -0.025em;
 }
 
+.hero-skills {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 18px;
+  color: var(--lime);
+  font: 500 18px/1.6 var(--font-heading);
+}
+
+.hero-skills li:not(:last-child)::after {
+  margin: 0 10px;
+  color: var(--text-dim);
+  content: "·";
+}
+
 .hero-intro {
   width: 80%;
-  margin: 30px 0;
+  margin: 22px 0 30px;
   color: var(--white);
   font-size: 20px;
   line-height: 1.5;
@@ -127,6 +141,13 @@
   }
 }
 
+/* Keeps the buttons clear of the About badge, which overlaps the hero. */
+@media (min-width: 768px) and (max-width: 1200px) {
+  .hero-inner {
+    padding-bottom: 150px;
+  }
+}
+
 @media (max-width: 767px) {
   .hero-inner {
     flex-direction: column;
@@ -136,6 +157,14 @@
   .hero-photo,
   .hero-intro {
     width: 100%;
+  }
+
+  .hero-skills {
+    font-size: 15px;
+  }
+
+  .hero-skills li:not(:last-child)::after {
+    margin: 0 7px;
   }
 
   .hero-title {

@@ -13,7 +13,7 @@ npm run build   # production build
 | `app/` | The page and its layout (fonts, title, description) |
 | `components/` | One component per section: `Header`, `Hero`, `About`, `Experience`, … |
 | `styles/` | One stylesheet per section, with matching class names |
-| `data/site.js` | Text for the menu, timeline, skills, achievements and social links |
+| `data/site.js` | Text for the menu, timeline, skills, contact form options and social links |
 | `data/projects.js` | The Shopify and WordPress projects |
 | `public/images/` | Images; project screenshots are in `projects/` |
 

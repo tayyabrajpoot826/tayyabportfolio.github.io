@@ -31,7 +31,11 @@
 }
 
 .about-intro {
-  color: var(--text-dim);
+  color: var(--text);
+}
+
+.about-intro p + p {
+  margin-top: 16px;
 }
 
 .about-facts {
